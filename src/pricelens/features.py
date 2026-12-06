@@ -55,7 +55,7 @@ def add_price_promo_features(daily: pd.DataFrame, catalog: pd.DataFrame, det_cfg
     ann["log_price"] = np.log(ann["price"])
     ann["log_regular_price"] = np.log(ann["regular_price"])
     ann["log_units"] = np.log(ann["units"].where(ann["units"] > 0))
-    ann["dow"] = ann["date"].dt.dayofweek
+    ann["dow"] = ann["date"].dt.day_of_week
     ann["week"] = ((ann["date"] - ann["date"].min()).dt.days // 7).astype(int)
     ann["trend"] = (ann["date"] - ann["date"].min()).dt.days / 7.0
     ann["gross_profit"] = ann["revenue"] - ann["unit_cost"] * ann["units"]

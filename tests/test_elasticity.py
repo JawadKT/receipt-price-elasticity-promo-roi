@@ -21,7 +21,7 @@ def _panel(true_e, seed=0, days=180):
         units = rng.poisson(mu)
         rows.append(pd.DataFrame({
             "product_name": name, "category": "c", "date": dates, "price": price, "units": units,
-            "is_promo": promo, "post_promo": post, "dow": dates.dayofweek,
+            "is_promo": promo, "post_promo": post, "dow": dates.day_of_week,
             "trend": np.arange(days) / 7, "log_price": np.log(price),
             "log_units": np.log(np.where(units > 0, units, np.nan)),
         }))

@@ -160,7 +160,7 @@ def _clean_lines(rng: np.random.Generator, sim: dict, prices: pd.DataFrame, n_da
     frames = []
     for t in range(n_days):
         date = start + pd.Timedelta(days=t)
-        dow = date.dayofweek
+        dow = date.day_of_week
         visitors = np.flatnonzero(rng.random(n_cust) < np.clip(visit_rate * DOW_VISIT_LIFT[dow], 0, 1))
         n_anon = rng.poisson(sim["anonymous_baskets_per_day"] * DOW_VISIT_LIFT[dow])
         aff = np.vstack([affinity[visitors], np.ones((n_anon, n_prod))])
