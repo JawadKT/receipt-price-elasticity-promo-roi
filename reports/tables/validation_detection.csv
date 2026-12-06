@@ -1,0 +1,6 @@
+metric,value
+promo_day_precision,1.0
+promo_day_recall,1.0
+permanent_change_recall,1.0
+permanent_changes_detected,6.0
+permanent_changes_true,6.0

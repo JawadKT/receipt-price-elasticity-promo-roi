@@ -1,0 +1,75 @@
+# PriceLens default configuration.
+# Every stage reads its knobs from here so experiments are reproducible
+# and nothing important is hard-coded inside the modules.
+
+paths:
+  raw_receipts: data/generated/raw_receipts.csv     # input to the pipeline
+  product_catalog: data/generated/product_catalog.csv
+  name_map: data/sample/product_name_map.csv         # raw -> canonical names
+  truth_dir: data/generated/truth                     # simulator ground truth (synthetic only)
+  processed_dir: data/processed
+  tables_dir: reports/tables
+  figures_dir: reports/figures
+  summary: reports/SUMMARY.md
+
+simulation:
+  seed: 42
+  start_date: "2025-03-03"      # a Monday
+  days: 182                     # ~26 weeks
+  n_customers: 900              # loyalty-card holders
+  visits_per_week_mean: 1.3     # average loyalty-customer trips per week
+  anonymous_baskets_per_day: 60 # shoppers without a loyalty card
+  promo_nonprice_lift: 1.10     # extra lift from flyer/display, on top of the price effect
+  promo_weeks_range: [2, 5]     # promos per product over the horizon
+  promo_depths: [0.10, 0.15, 0.20, 0.25, 0.30]
+  promo_length_days: 7
+  min_gap_between_promos_days: 21
+  post_promo_window_days: 7
+  messiness:                    # rates of injected data-quality problems
+    name_variant_rate: 0.15
+    duplicate_line_rate: 0.004
+    return_rate: 0.003
+    missing_price_rate: 0.003
+    price_typo_rate: 0.001
+    bad_timestamp_rate: 0.0005
+    test_item_lines: 25
+
+cleaning:
+  price_outlier_ratio: 3.0       # drop lines priced >3x or <1/3x the product-day median
+  line_total_tolerance: 0.02     # dollars
+
+detection:
+  reference_window_days: 28      # trailing window for the regular (reference) price
+  promo_min_discount: 0.05       # >=5% below regular price counts as promo
+  max_promo_days: 21             # longer "discounts" are re-labelled as permanent cuts
+  permanent_min_change: 0.02     # min regular-price step to log as permanent change
+  post_promo_window_days: 7
+
+frequency:
+  new_buyer_lookback_days: 56    # "new-to-product" = no purchase of that product in this window
+
+elasticity:
+  min_days: 28
+  min_unique_prices: 3
+  cov_type: HC3                  # heteroskedasticity-robust standard errors
+  shrinkage: true                # empirical-Bayes pooling toward the category mean
+  selected_model: pooled_poisson_eb   # model whose estimates feed the profit simulation
+
+simulation_profit:
+  discounts: [0.05, 0.10, 0.15, 0.20, 0.25, 0.30]
+  promo_length_days: 7
+  post_window_days: 7
+  fixed_cost_per_promo: 40.0     # flyer slot / display build / labour, $ per promo-week
+  # share of the markdown reimbursed by the supplier (trade / vendor funding).
+  # A business input, not estimated: branded packaged goods are usually co-funded,
+  # fresh categories rarely are. Set all to 0 to see unfunded economics.
+  vendor_funding_share:
+    beverage: 0.60
+    pantry: 0.50
+    dairy: 0.25
+    meat: 0.25
+    bakery: 0.0
+    produce: 0.0
+  baseline_weeks: 8              # recent regular-price weeks used for baseline demand
+  n_draws: 5000
+  seed: 7

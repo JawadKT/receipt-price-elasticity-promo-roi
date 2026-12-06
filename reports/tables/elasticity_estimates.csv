@@ -1,0 +1,23 @@
+product_name,model,elasticity,se,ci_low,ci_high,p_value,n_obs,identified,condition_number,shrink_weight,tau
+apples kg,pooled_poisson_eb,-0.803,0.1412,-1.0797,-0.5262,0.0,182,True,,0.9036,0.4546
+bacon 375g,pooled_poisson_eb,-1.7608,0.1663,-2.0868,-1.4348,0.0,182,True,,0.8661,0.4546
+bagels 6pk,pooled_poisson_eb,-1.2923,0.1642,-1.6141,-0.9705,0.0,182,True,,0.8696,0.4546
+bananas kg,pooled_poisson_eb,-0.5139,0.1708,-0.8486,-0.1791,0.0026,182,True,,0.8589,0.4546
+butter 454g,pooled_poisson_eb,-1.6055,0.1795,-1.9573,-1.2537,0.0,182,True,,0.8441,0.4546
+cereal 525g,pooled_poisson_eb,-2.094,0.1564,-2.4004,-1.7875,0.0,182,True,,0.8817,0.4546
+cheddar 400g,pooled_poisson_eb,-1.6194,0.188,-1.9879,-1.2508,0.0,182,True,,0.8289,0.4546
+chicken breast kg,pooled_poisson_eb,-1.314,0.2406,-1.7857,-0.8424,0.0,182,True,,0.7198,0.4546
+coffee 925g,pooled_poisson_eb,-1.9926,0.2621,-2.5063,-1.4788,0.0,182,True,,0.6676,0.4546
+cola 2L,pooled_poisson_eb,-2.2021,0.1766,-2.5482,-1.8559,0.0,182,True,,0.8491,0.4546
+croissants 6pk,pooled_poisson_eb,-2.5249,0.1822,-2.882,-2.1678,0.0,182,True,,0.8394,0.4546
+eggs dozen,pooled_poisson_eb,-1.0537,0.2141,-1.4734,-0.634,0.0,182,True,,0.7781,0.4546
+ground beef kg,pooled_poisson_eb,-1.4386,0.2931,-2.013,-0.8641,0.0,182,True,,0.5844,0.4546
+milk 2L,pooled_poisson_eb,-0.6517,0.1576,-0.9607,-0.3428,0.0,182,True,,0.8798,0.4546
+olive oil 1L,pooled_poisson_eb,-1.2661,0.2739,-1.8029,-0.7294,0.0,182,True,,0.6371,0.4546
+orange juice 1.75L,pooled_poisson_eb,-1.6949,0.1276,-1.9449,-1.4448,0.0,182,True,,0.9212,0.4546
+pasta 900g,pooled_poisson_eb,-1.5214,0.136,-1.7879,-1.2549,0.0,182,True,,0.9106,0.4546
+rice 2kg,pooled_poisson_eb,-1.1407,0.2344,-1.6,-0.6813,0.0,182,True,,0.7342,0.4546
+spinach 312g,pooled_poisson_eb,-1.187,0.3404,-1.8543,-0.5198,0.0005,182,True,,0.4393,0.4546
+tomatoes kg,pooled_poisson_eb,-1.1677,0.1747,-1.5101,-0.8254,0.0,182,True,,0.8524,0.4546
+white bread,pooled_poisson_eb,-0.8972,0.236,-1.3598,-0.4346,0.0001,182,True,,0.7305,0.4546
+yogurt 650g,pooled_poisson_eb,-1.3987,0.1604,-1.7131,-1.0843,0.0,182,True,,0.8755,0.4546

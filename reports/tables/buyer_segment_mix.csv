@@ -1,0 +1,10 @@
+period,frequency_segment,unit_share
+post_promo,heavy,0.6136
+post_promo,light,0.1031
+post_promo,medium,0.2834
+promo,heavy,0.6142
+promo,light,0.1046
+promo,medium,0.2812
+regular,heavy,0.6132
+regular,light,0.1056
+regular,medium,0.2812

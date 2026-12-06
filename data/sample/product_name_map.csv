@@ -1,5 +1,9 @@
-raw_name,canonical_name,category
-"WHOLE MILK 1L","Whole Milk 1L","Dairy"
-"whole milk 1 litre","Whole Milk 1L","Dairy"
-"TPAPER 12PK","Toilet Paper 12-roll","Household"
-"CKN BRST 1KG","Chicken Breast 1kg","Meat"
+raw_name,canonical_name
+CHKN BRST KG,chicken breast kg
+GRND BEEF KG,ground beef kg
+OJ 1.75L,orange juice 1.75L
+CROISSANT 6PK,croissants 6pk
+CHED 400G,cheddar 400g
+EVOO 1L,olive oil 1L
+WHT BREAD,white bread
+SPINACH BAG 312G,spinach 312g

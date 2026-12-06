@@ -1,0 +1,23 @@
+product_name,category,recommendation,recommended_discount,elasticity,margin_pct,vendor_funding_share,exp_incremental_profit,profit_p05,profit_p95,prob_profitable,exp_roi
+coffee 925g,beverage,promote at 30%,0.3,-1.9926,0.3602,0.6,92.352,9.7805,185.0021,0.9694,0.3063
+cola 2L,beverage,promote at 30%,0.3,-2.2021,0.3584,0.6,47.5138,14.7242,82.3408,0.9932,0.2565
+orange juice 1.75L,beverage,promote at 30%,0.3,-1.6949,0.3606,0.6,21.2095,-12.6447,56.3,0.8486,0.0951
+cereal 525g,pantry,promote at 30%,0.3,-2.094,0.3767,0.5,3.8756,-23.4719,33.3051,0.5814,0.0182
+croissants 6pk,bakery,do not promote,0.0,-2.5249,0.4924,0.0,-15.4039,-33.098,3.516,0.082,-0.1103
+bagels 6pk,bakery,do not promote,0.0,-1.2923,0.4511,0.0,-37.488,-49.1884,-25.6438,0.0,-0.6201
+spinach 312g,produce,do not promote,0.0,-1.187,0.38,0.0,-41.1114,-49.7781,-32.3308,0.0,-0.6779
+white bread,bakery,do not promote,0.0,-0.8972,0.4499,0.0,-41.6357,-63.6501,-20.0348,0.0014,-0.5312
+tomatoes kg,produce,do not promote,0.0,-1.1677,0.3808,0.0,-41.8096,-54.8793,-28.6244,0.0,-0.5757
+apples kg,produce,do not promote,0.0,-0.803,0.4345,0.0,-42.7111,-59.6754,-25.3358,0.0,-0.545
+cheddar 400g,dairy,do not promote,0.0,-1.6194,0.295,0.25,-45.5118,-58.6655,-31.6994,0.0,-0.6217
+yogurt 650g,dairy,do not promote,0.0,-1.3987,0.2707,0.25,-47.3425,-55.922,-38.4164,0.0,-0.7388
+butter 454g,dairy,do not promote,0.0,-1.6055,0.2696,0.25,-48.0233,-60.5182,-35.5617,0.0,-0.6523
+bananas kg,produce,do not promote,0.0,-0.5139,0.3787,0.0,-48.7505,-60.4271,-36.7801,0.0,-0.6962
+pasta 900g,pantry,do not promote,0.0,-1.5214,0.3211,0.5,-51.2452,-63.2568,-39.062,0.0,-0.9253
+rice 2kg,pantry,do not promote,0.0,-1.1407,0.3736,0.5,-53.1894,-65.9514,-40.0961,0.0,-0.9965
+eggs dozen,dairy,do not promote,0.0,-1.0537,0.2695,0.25,-53.7426,-65.954,-41.5036,0.0,-0.7425
+bacon 375g,meat,do not promote,0.0,-1.7608,0.3004,0.25,-54.3537,-68.8662,-39.6122,0.0,-0.7652
+olive oil 1L,pantry,do not promote,0.0,-1.2661,0.3202,0.5,-58.6189,-75.5112,-41.7091,0.0,-0.9694
+milk 2L,dairy,do not promote,0.0,-0.6517,0.3488,0.25,-64.0745,-90.8216,-37.5344,0.0,-0.6773
+ground beef kg,meat,do not promote,0.0,-1.4386,0.3002,0.25,-81.9793,-117.993,-46.0705,0.0002,-0.7353
+chicken breast kg,meat,do not promote,0.0,-1.314,0.3002,0.25,-96.7471,-141.2775,-52.1525,0.0002,-0.7493

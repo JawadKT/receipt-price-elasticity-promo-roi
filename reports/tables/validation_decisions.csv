@@ -1,0 +1,23 @@
+product_name,oracle_discount,chosen_discount,oracle_profit,chosen_true_profit,regret,same_go_no_go
+apples kg,0.0,0.0,0.0,0.0,0.0,True
+bacon 375g,0.0,0.0,0.0,0.0,0.0,True
+bagels 6pk,0.0,0.0,0.0,0.0,0.0,True
+bananas kg,0.0,0.0,0.0,0.0,0.0,True
+butter 454g,0.0,0.0,0.0,0.0,0.0,True
+cereal 525g,0.3,0.3,1.2603,1.2603,0.0,True
+cheddar 400g,0.0,0.0,0.0,0.0,0.0,True
+chicken breast kg,0.0,0.0,0.0,0.0,0.0,True
+coffee 925g,0.3,0.3,63.3597,63.3597,0.0,True
+cola 2L,0.3,0.3,63.2303,63.2303,0.0,True
+croissants 6pk,0.0,0.0,0.0,0.0,0.0,True
+eggs dozen,0.0,0.0,0.0,0.0,0.0,True
+ground beef kg,0.0,0.0,0.0,0.0,0.0,True
+milk 2L,0.0,0.0,0.0,0.0,0.0,True
+olive oil 1L,0.0,0.0,0.0,0.0,0.0,True
+orange juice 1.75L,0.3,0.3,13.6837,13.6837,0.0,True
+pasta 900g,0.0,0.0,0.0,0.0,0.0,True
+rice 2kg,0.0,0.0,0.0,0.0,0.0,True
+spinach 312g,0.0,0.0,0.0,0.0,0.0,True
+tomatoes kg,0.0,0.0,0.0,0.0,0.0,True
+white bread,0.0,0.0,0.0,0.0,0.0,True
+yogurt 650g,0.0,0.0,0.0,0.0,0.0,True

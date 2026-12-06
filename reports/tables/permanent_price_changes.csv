@@ -1,0 +1,7 @@
+product_name,date,old_price,new_price,pct_change,direction
+apples kg,2025-05-12,4.39,4.81,0.0957,increase
+cereal 525g,2025-05-27,5.99,6.53,0.0902,increase
+cheddar 400g,2025-05-30,7.99,8.27,0.035,increase
+croissants 6pk,2025-04-15,5.49,5.95,0.0838,increase
+milk 2L,2025-06-02,4.99,5.59,0.1202,increase
+rice 2kg,2025-07-23,6.49,7.04,0.0847,increase

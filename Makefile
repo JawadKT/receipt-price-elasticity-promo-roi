@@ -1,31 +1,22 @@
-.PHONY: help install test lint format clean
-
-help:
-	@echo "Available commands:"
-	@echo "  make install    Install dependencies"
-	@echo "  make test       Run tests"
-	@echo "  make lint       Run linting"
-	@echo "  make format     Format code"
-	@echo "  make clean      Remove generated files"
+.PHONY: install data run test lint notebook clean
 
 install:
-	pip install -r requirements.txt
-	pip install -e .
+	pip install -e ".[dev]"
+
+data:
+	pricelens simulate
+
+run:
+	pricelens run
 
 test:
-	pytest tests/ -v --cov=src
+	pytest
 
 lint:
-	flake8 src/ tests/
-	mypy src/
+	ruff check src tests
 
-format:
-	black src/ tests/
-	isort src/ tests/
+notebook:
+	jupyter nbconvert --to notebook --execute --inplace notebooks/01_pricelens_walkthrough.ipynb
 
 clean:
-	find . -type d -name "__pycache__" -exec rm -rf {} +
-	find . -type f -name "*.pyc" -delete
-	find . -type f -name "*.pyo" -delete
-	find . -type d -name "*.egg-info" -exec rm -rf {} +
-	rm -rf build/ dist/ .pytest_cache/ .coverage htmlcov/
+	rm -rf data/generated data/processed .pytest_cache
